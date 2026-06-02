@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Env / secrets
+.env
+src/backend/.env
+src/backend/keys/
+*.pem
+
+# Flutter / Dart
+src/frontend/.dart_tool/
+src/frontend/build/
+src/frontend/.flutter-plugins*
+src/frontend/android/.gradle/
+*.iml
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Docker volumes / data
+pgdata/
